@@ -1,10 +1,9 @@
 ---
 name: mr-market-interpretation
-description: Apply Benjamin Graham's iconic Mr. Market metaphor to understand market
-  behavior, identify emotional extremes, and find opportunities in irrationality.
+description: Apply Benjamin Graham's iconic Mr. Market metaphor to understand market behavior, identify emotional extremes, and find opportunities in irrationality.
 license: MIT
 metadata:
-  version: 1.0.0
+  version: 1.0.1
   author: sethmblack
 keywords:
 - absurdist
