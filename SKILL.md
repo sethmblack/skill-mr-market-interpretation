@@ -4,7 +4,7 @@ description: Apply Benjamin Graham's iconic Mr. Market metaphor to understand ma
 license: MIT
 metadata:
   author: sethmblack
-  version: 1.0.4538
+  version: 1.0.4539
 repository: https://github.com/sethmblack/paks-skills
 keywords:
 - absurdist
